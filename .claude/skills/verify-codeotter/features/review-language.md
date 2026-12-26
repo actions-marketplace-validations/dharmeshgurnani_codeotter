@@ -56,3 +56,4 @@ Preconditions:
 - The Mermaid cleaner strips `[`, `]`, `"`, `|`, `<`, `>` and backticks from labels, so the stub's `[hi-IN] Blast radius` is drawn as `hi-IN Blast radius`. A real translation has none of these.
 - Texts posted before a review's own translation (triage, `Review running`, the pending status) are English on a repository's first review in a language, and never wait for Sarvam.
 - A review stored before the labels were translated posts English labels until it is re-run.
+- `codeotter review --lang hi-IN` translates the CLI review's summary, walkthrough and findings; it takes the key from `SARVAM_API_KEY` or a saved Sarvam key, never from `--key`.
